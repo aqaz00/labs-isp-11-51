@@ -1,0 +1,7 @@
+[run]
+source = src
+# main.py — только запуск (одна строка вызова), логики в нём нет
+omit = src/main.py
+
+[report]
+show_missing = True
